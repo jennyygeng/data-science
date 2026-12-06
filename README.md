@@ -33,3 +33,5 @@ The analysis investigates whether greater provider availability is associated wi
 
 * **`final-project.ipynb`**: The complete Python notebook containing API extraction, data cleaning, integration, statistical analysis, visualizations, and the interactive explorer.
 * **`final-project-report.pdf`**: The final technical report detailing the methodology, research findings, development challenges, and limitations.
+
+**Note:** Due to the size of the original datasets, raw CSV files are not included in this repository. The notebook retains the API extraction functions and saved analytical outputs. Full data extraction is disabled by default to avoid lengthy downloads.
