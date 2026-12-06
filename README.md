@@ -19,6 +19,7 @@ The analysis investigates whether greater provider availability is associated wi
 * **Feature Engineering:** Incorporated 2025 U.S. Census population estimates to calculate Medicare-enrolled providers per 100,000 residents.
 * **Statistical Analysis:** Implemented Pearson correlation, simple linear regression, and geographic premium dispersion calculations using NumPy.
 * **Interactive Dashboard:** Developed a Healthcare Marketplace Explorer using ipywidgets and Matplotlib, allowing users to compare insurance costs and provider availability across states.
+* **Key Findings:** Identified a moderate negative association between provider availability and average insurance deductibles (r = -0.404), while other insurance affordability measures exhibited very weak linear relationships.
 
 ## 🛠️ Tech Stack
 
